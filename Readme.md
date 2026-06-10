@@ -39,6 +39,8 @@ public class CryptoQuoteService(IHttpClientFactory httpClientFactory, IOptions<A
         // ... logic
     }
 }
+```
+
 3. How would you track down a performance issue in production? Have you ever had to do this?
 Yes, I have tracked down performance issues in production environments. My approach is systematic:
 
@@ -56,7 +58,7 @@ It reinforced my understanding of distributed systems, specifically the trade-of
 I found this technical assessment highly practical and well-structured. Unlike purely algorithmic assignments (like LeetCode puzzles), this task accurately reflects the day-to-day challenges of a backend developer: integrating with third-party APIs, handling data transformations, ensuring security via configurations, and adhering to clean code practices. It provides a great canvas to demonstrate architectural thinking.
 
 6. Please, describe yourself using JSON.
-JSON
+```JSON
 {
   "developer": {
     "name": "AmirHossein",
@@ -77,3 +79,4 @@ JSON
     "coffeeConsumptionPerDay": 3
   }
 }
+```
