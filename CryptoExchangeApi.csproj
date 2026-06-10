@@ -7,7 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.8" />
+    <Compile Remove="CryptoExchangeApi.Tests\**" />
+    <Content Remove="CryptoExchangeApi.Tests\**" />
+    <EmbeddedResource Remove="CryptoExchangeApi.Tests\**" />
+    <None Remove="CryptoExchangeApi.Tests\**" />
   </ItemGroup>
 
 </Project>
